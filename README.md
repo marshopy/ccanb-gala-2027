@@ -7,9 +7,9 @@ This repository holds the scripts, shot lists, prompts and guides. The video, pi
 | Chapter | State on December 25, 2026 |
 |---|---|
 | 1 《溯源》 | Film finished in 1080p without voices. Real voices and Chinese subtitles come in January 2027 |
-| 2 《遥遥故乡》 | A recommended still picture for each background, waiting for a choice |
+| 2 《遥遥故乡》 | Background pictures approved, videos not made yet |
 | 3 《传承》 | The same, for the classroom and the closing scene. The rest should be real school photos |
-| 4 《夜宴》 | A recommended still picture for each background, waiting for a choice |
+| 4 《夜宴》 | Background pictures approved, videos not made yet |
 
 ## Read these first
 

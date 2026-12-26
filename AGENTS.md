@@ -4,7 +4,7 @@ This is the instruction file for any coding agent (Codex, Claude Code, …). `CL
 
 ## Current work
 - **Chapter 1 《溯源》** is in `ch1_v2/`. The current film is `ch1_v2/cuts/ch1_v2_stage_v5.mp4` (1080p, 144 s), built by `ch1_v2/make_film_1080p.py`. Read `ch1_v2/README.md` first. What is left: real voices and Chinese subtitles in January 2027 (`docs/ch1-plan.md`).
-- **Chapters 2, 3 and 4** have still pictures (2026-12-25), in `ch2/`, `ch3/` and `ch4/`. Recommended pictures and alternatives are listed in `docs/ch2-4-stills-review.md`. The user and Yi have not picked yet. Only two 5-second test clips exist (`ch2/clips/`, `ch4/clips/`).
+- **Chapters 2, 3 and 4** have still pictures (2026-12-25), in `ch2/`, `ch3/` and `ch4/`. The user approved all eleven recommended pictures on 2026-12-25; they and the video plan are in `docs/ch2-4-stills-review.md`. Only two 5-second test clips exist (`ch2/clips/`, `ch4/clips/`).
 - The girl's name is **Cindy** (Alice in the Word scripts and in older files). She is a real actor live on stage and is never on screen.
 - **Grandpa in Chapter 1** is an AI character on screen, described in words only. His portrait is `ch1_v2/cast/grandpa_look.png` (`GRANDPA_look2_gptimage2.6_t1`, picked by the user 2026-12-25).
 - Model for video: **Seedance 2.6 Flash, 1080p, 16:9**, 40 credits a second (user's choice, 2026-12-25). For calm backgrounds that start from a finished still, Seedance 1.0 Fast (9 credits a second, 5 or 10 s) passed a first test; see `docs/ch2-4-stills-review.md`. Stills: Seedream 5.5, 1.5K, 8 credits each.

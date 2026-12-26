@@ -9,7 +9,9 @@ December 25, 2026. All 31 stills were checked at full size against section 4 of 
 
 The result is on the sheets `CH2_look_options.jpg`, `CH3_look_options.jpg` and `CH4_look_options.jpg` in OneDrive (`AI_Film_Files/ch2`, `ch3`, `ch4`). Each row shows the recommended picture, a stage preview with actor outlines, and the alternative.
 
-## Recommended pictures
+## Approved pictures
+
+The project owner approved all eleven recommended pictures on December 25, 2026.
 
 | Chapter | Background | File | What was wrong before, and what changed |
 |---|---|---|---|
@@ -39,10 +41,30 @@ The result is on the sheets `CH2_look_options.jpg`, `CH3_look_options.jpg` and `
 
 ## Still to decide
 
-- You and Yi choose the pictures.
 - The screen shape at the venue. All pictures are 16:9.
 - How much of the screen the actors cover. The previews assume the lower 40%.
 - Chapter 3, "Learning Memories" and "Generations": real school photos are recommended.
+
+## Video plan for the approved pictures
+
+Each background gets one short clip on Seedance 1.0 Fast with a still camera. The Mac slows it down and repeats it with soft overlaps to fill the scene, which is free. Times come from the Word scripts and will change in rehearsal.
+
+| Chapter | Background | On screen | Start picture | New clip | Credits | Movement |
+|---|---|---|---|---|---|---|
+| 2 | Quiet Evening | 0:00 to 0:30 | `CH2_street…_t1` | 10 s | 90 | Snow falls lightly, a window glows |
+| 2 | Childhood River | 0:30 to about 0:52 | `CH2_river…_t1` | none | 0 | Test clip made (5 s). Remove the glint on the Mac |
+| 2 | Trees of Home | about 0:52 to 1:40 | `CH2_trees…_t3` | 10 s | 90 | Leaves and fruit move in a light wind |
+| 2 | Warmth of Home | 1:40 to 2:00 | `CH2_home…_t3` | 10 s | 90 | Window light flickers softly, dried persimmons sway |
+| 3 | Classroom | 0:00 to 0:30, 1:10 to 1:40 | `CH3_classroom…_t3` | 10 s | 90 | Paper lanterns turn, sunlight shifts. The characters are added afterwards |
+| 3 | Final scene | 1:40 to 2:00 | `CH3_scroll…_t4_fixed` | 10 s | 90 | Mist drifts, water shimmers |
+| 4 | Year of the Goat | 0:00 to 0:40 | `CH4_goat…_t3` | 10 s | 90 | Lanterns glow and sway, gold shimmers |
+| 4 | Red Envelopes | 0:40 to 1:20 | `CH4_envelope…_t2_fixed` | 10 s | 90 | Envelopes and blossoms sway |
+| 4 | Cindy's Gift | 1:20 to 2:05 | `CH4_gift…_t3` | 10 s | 90 | The light behind the paper breathes slowly |
+| 4 | Audience Celebration | 2:05 to 2:35 | `CH4_audience…_t3_fixed` | none | 0 | Test clip made (5 s) |
+| 4 | Final | 2:35 to 3:00 | `CH4_final…_t3` | 10 s | 90 | Lanterns sway, golden rays shimmer |
+| | **Total** | | | **90 s** | **810** | |
+
+With half as much again for retakes: about 1220 credits. Chapter 3 from 0:30 to 1:10 uses real school photos. The repeating has not been tested yet.
 
 ## Test of a cheaper video model (December 25, 2026)
 
