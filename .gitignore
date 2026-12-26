@@ -1,0 +1,35 @@
+# --- real people: never commit ---
+cast/
+
+# --- Word scripts: the master copies are in OneDrive ---
+# Keep the leading slash. On a Mac, "Scripts/" without it would also hide ch1_v2/scripts/
+/Scripts/
+*.docx
+
+# --- media: lives in OneDrive ---
+*.mp4
+*.mov
+*.mkv
+*.wav
+*.audio
+*.mp3
+*.aac
+*.m4a
+*.png
+*.jpg
+*.jpeg
+*.webp
+# small public-domain drawings the film needs
+!**/glyphs/*.png
+
+# --- old trial copies ---
+/Claude outputs/
+
+# --- local and private ---
+.DS_Store
+~$*
+__pycache__/
+.venv/
+.env
+.env.*
+.claude/settings.local.json

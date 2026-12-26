@@ -1,0 +1,41 @@
+{
+ "_how_to_swap": "Each character is a slot. To replace a character, write a new look_prompt in words (no photos of real people), make the picture, put its node id in ref_node, rebuild the prompts (python3 build_prompts.py) and make only the shots listed for that slot again (cast column in shots.csv). Voices are separate and can be replaced without touching the pictures.",
+ "GRANDPA": {
+  "role": "Elder (Grandpa)",
+  "actor": "AI character, described in words only (GRANDPA_look2_gptimage2.6_t1, picked by the user 2026-12-25); Dreamina refused the actor's photos",
+  "source": "cast/grandpa_source.jpg",
+  "look": "cast/grandpa_look.png",
+  "source_node": "node_24nce7r4jn",
+  "source_side": "cast/grandpa_source_side.jpg",
+  "source_side_node": "node_c3bn665v06",
+  "ref_node": "node_xkpn94xhna",
+  "desc": "the elderly man from the reference: silver-white hair combed back, thin-rimmed glasses, kind face, long dark-indigo traditional Chinese robe",
+  "look_prompt": "Portrait reference photo of the same elderly man shown in both reference images (the first is a front view, the second a side view). Keep his face, glasses, hairstyle and age exactly as they are: a Chinese grandfather in his early nineties with silver-white hair combed back, thin-rimmed glasses and a kind, gentle smile. He now wears a long dark-indigo traditional Chinese robe (changshan) with a mandarin collar and cloth knot buttons. Half-body, front view, standing, soft even studio light, plain light-grey background. Photorealistic, sharp, high detail, natural skin texture. No text, no logo.",
+  "voice": "a deep, warm, resonant voice of a Chinese grandfather in his nineties, slow and gentle, natural English with a light Mandarin accent",
+  "ref_node_old": "node_y6ez8q4tb6"
+ },
+ "ALICE": {
+  "role": "Young girl (Alice)",
+  "actor": "AI girl of film v4 (refs/granddaughter.png). In the show Cindy is a real actor live on stage; no photo of them is needed",
+  "source": "cast/alice_source.png",
+  "look": "cast/alice_look.png",
+  "source_node": "node_sdt7s0hm96",
+  "ref_node": "node_1z6rqh97x2",
+  "desc": "the girl from the reference: about eight years old, shoulder-length black hair with straight bangs, simple long white dress, with a small plain round red paper lantern glowing softly from within, carried by a short wooden handle",
+  "look_prompt": "Portrait reference photo of the same girl as in the reference image. Keep her face, hair and age exactly as they are: about eight years old, shoulder-length black hair with straight bangs. She now wears a simple long white cotton dress with long sleeves and holds a small plain round red paper lantern, glowing softly from within, in both hands. Half-body, front view, soft even studio light, plain light-grey background. Photorealistic, sharp, high detail, natural skin texture. No text, no logo.",
+  "voice": "a bright, clear voice of an eight-year-old girl, native Canadian English, curious and natural"
+ },
+ "WORLD": "a vast, dark, ancient place at night: a few tall natural stone pillars, rough, irregular and wind-eroded like ancient sandstone rock formations, standing on bare, cracked, dusty earth with small scattered rocks, a long ribbon of white silk lying across the ground like a sleeping river, and the dim outlines of large traditional Chinese drums in deep shadow far behind; near-black surroundings with a hint of deep blue, low drifting mist",
+ "LOCATION_NODES": {
+  "WORLD": "node_g13g2r279h",
+  "TIANSHAN": "node_7hye0xm7wg",
+  "KIZIL": "node_gx5ztq3azr",
+  "YELLOW_RIVER": "node_m03z893y68",
+  "KUIMEN": "node_4w99nn23p3"
+ },
+ "YELLOW_RIVER": "Qiankun Bend, between Shaanxi and Shanxi",
+ "KUIMEN": "Kuimen, the entrance to Qutang Gorge",
+ "TIANSHAN": "the southern Tianshan range in Xinjiang, with bare, sharply folded red-brown foothills rising to a long line of snow-capped peaks",
+ "KIZIL": "the Kizil Caves in Xinjiang, a long, rugged cliff of pale sand-coloured layered rock with dark arched cave mouths of different sizes cut at several uneven heights across its face, some joined by narrow rock ledges, as it looked in ancient times, with no modern stairs, railings or concrete",
+ "STYLE": "Photorealistic, cinematic, 16:9, soft volumetric haze, natural skin texture. No music, no subtitles, no on-screen text, no extra people, no classical columns, no paving, no ruined buildings, no lamps or lanterns except the girl's red paper lantern."
+}

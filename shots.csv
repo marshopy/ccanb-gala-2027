@@ -1,0 +1,35 @@
+shot,kind,speaker,cut_s,gen_s,en,zh,frame
+S01,BR,,4.0,4,,,空镜·加拿大冬夜：积雪树林、远处河流
+S02,BR,,3.0,4,,,室内全景·爷爷翻相册，孙女走进坐下
+S03,DLG,GD,2.8,4,"Grandpa, what are you looking at?",爷爷，您在看什么呀？,中近景·孙女
+S04,DLG,GP,3.4,5,"Old photographs, from my hometown in China.",老照片，是在我中国老家拍的。,中近景·爷爷看相册
+S05,DLG,GD,5.1,7,But I grew up in Canada. So where am I really from?,可我是在加拿大长大的。那我到底是从哪里来的呢？,中近景·孙女
+S06,DLG,GP,6.3,8,"You were born in Canada, but China is part of your family story too.",你生在加拿大，可中国也是我们家故事的一部分。,中近景·爷爷合上相册
+S07,DLG,GD,3.2,5,Can one person belong to two places?,一个人可以同时属于两个地方吗？,近景·孙女
+S08,DLG,GP,5.5,7,"Of course. A tree may grow new branches under a new sky,",当然可以。树在新的天空下，会长出新的枝叶，,近景·爷爷
+S09,DLG,GP,4.0,5,but it never forgets its roots.,却永远不会忘记自己的根。,特写·爷爷（缓推）
+S10,VO,GP,5.1,7,Canada welcomed our family and gave us a place to grow.,加拿大接纳了我们一家，给了我们成长的地方。,空镜·圣约翰河、山丘、秋林、枫叶
+S11,DLG,GD,3.2,5,What do you remember most about China?,您对中国印象最深的是什么？,中近景·孙女
+S12,VO,GP,5.9,7,"The Yangtze, and the Yellow River, the mother river of the Chinese nation.",长江，还有黄河——中华民族的母亲河。,空镜·长江峡谷 → 黄河
+S13,DLG,GD,2.4,4,Like our Saint John River?,就像我们的圣约翰河一样吗？,近景·孙女
+S14,DLG,GP,5.1,7,Every river has its own journey. But all rivers give life.,每条河都有自己的旅程，但每条河都孕育着生命。,中近景·爷爷微笑
+S15,BR,,3.0,4,,,空镜·两国山河交融，红枫叶化作红梅
+S16,DLG,GD,3.2,5,What did our family bring with us?,我们家带来了什么呢？,中近景·孙女
+S17,DLG,GP,4.2,6,"Our language, our stories, our traditions, and our values.",我们的语言、我们的故事、我们的传统，还有我们的价值观。,中近景·爷爷
+S18,DLG,GD,1.7,4,Values like what?,什么样的价值观？,近景·孙女
+S19,DLG,GP,5.9,7,Be kind. Work hard. Respect others. Care for family and community.,与人为善，勤劳肯干，尊重他人，关爱家庭与社区。,特写·爷爷
+S20,DLG,GD,2.8,4,Those sound like Canadian values too.,听起来也很像加拿大的价值观。,中近景·孙女
+S21,DLG,GP,4.2,6,They are. Different lands can share the same hopes.,是的。不同的土地，可以怀着同样的希望。,中近景·爷爷
+S22,DLG,GD,5.1,7,So I don't have to choose between being Canadian and being Chinese?,所以，我不用在加拿大人和中国人之间做选择？,近景·孙女
+S23,DLG,GP,3.8,5,No. You can carry the best of both.,不用。两边最好的，你都可以带在身上。,近景·爷爷
+S24,DLG,GD,3.6,5,Will you teach me more about our traditions?,您能多教我一些我们的传统吗？,双人中景·两人起身，孙女牵起爷爷的手
+S25,DLG,GP,5.9,7,"Yes. But one day, you must share them with the generation after you.",好。但总有一天，你要把它们传给你的下一代。,近景·爷爷
+S26,DLG,GD,1.3,4,I promise.,我保证。,特写·孙女
+S27,DLG,GP,3.8,5,Our heritage is not only something behind us.,我们的传承，不只是身后的过去。,近景·爷爷
+S28,DLG,GD,2.0,4,It lives within us.,它就活在我们心里。,近景·孙女
+S29,DLG,GP,2.2,4,It gives us roots.,它给了我们根。,近景·爷爷
+S30,DLG,GD,3.2,5,And it helps us grow new branches.,也让我们长出新的枝叶。,近景·孙女
+S31,TOG,GP+GD,3.5,5,"This is our story, heritage across generations.",这就是我们的故事——世代传承。,背影全景·两人牵手望向窗外大树
+S32,DLG,GD,2.0,4,Welcome to Chapter One...,欢迎来到第一章……,中近景·孙女转向镜头
+S33,DLG,GP,1.8,4,Roots of Heritage.,溯源。,中近景·爷爷转向镜头
+S34,BR,,5.0,5,,,空镜·根深叶茂的大树 + 片名卡
