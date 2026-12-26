@@ -75,7 +75,7 @@ If credits run short, keep the looking-up, wide and walking-away shots (about 1,
 
 ### Needed before steps 3 and 4
 
-- **Screen shape at the venue:** normal widescreen (16:9) or extra wide. This affects every shot.
+- **Screen shape at the venue:** settled. Same venue as in 2026, normal widescreen (16:9).
 - **Yi's OK on two changes:** Cindy appears only on stage, and at the end Grandpa walks toward the caves on the screen while she follows offstage. The script has him take her hand.
 
 ## Part 2: January 2027 (no credits)
@@ -121,7 +121,6 @@ New pictures, changes to Grandpa's face, and lip matching all need Dreamina. Aft
 
 ## Still open
 
-- Screen shape at the venue.
 - Yi's OK on the two staging changes above.
 - Yi's approval of the early character forms (山, 水, 日, 月), the caves shown without modern walkways, and the use of the Cave 38 photos.
 - The actor should be told that the AI Grandpa's look is modelled on theirs.

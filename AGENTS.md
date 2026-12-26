@@ -7,6 +7,8 @@ This is the instruction file for any coding agent (Codex, Claude Code, …). `CL
 - **Chapters 2, 3 and 4** have still pictures (2026-12-25), in `ch2/`, `ch3/` and `ch4/`. The user approved all eleven recommended pictures on 2026-12-25; they and the video plan are in `docs/ch2-4-stills-review.md`. Only two 5-second test clips exist (`ch2/clips/`, `ch4/clips/`).
 - The girl's name is **Cindy** (Alice in the Word scripts and in older files). She is a real actor live on stage and is never on screen.
 - **Grandpa in Chapter 1** is an AI character on screen, described in words only. His portrait is `ch1_v2/cast/grandpa_look.png` (`GRANDPA_look2_gptimage2.6_t1`, picked by the user 2026-12-25).
+- **Grandpa in Chapter 4** is the same AI Grandpa, also only on the screen, not live (user, 2026-12-25). Plan in `docs/ch2-4-stills-review.md`.
+- The venue is the same as in 2026: normal widescreen, 16:9 (user, 2026-12-25).
 - Model for video: **Seedance 2.6 Flash, 1080p, 16:9**, 40 credits a second (user's choice, 2026-12-25). For calm backgrounds that start from a finished still, Seedance 1.0 Fast (9 credits a second, 5 or 10 s) passed a first test; see `docs/ch2-4-stills-review.md`. Stills: Seedream 5.5, 1.5K, 8 credits each.
 - Communication is in English. Subtitles are in Chinese only. The Word files are the final scripts.
 - Keep every script in the chapter's `scripts/` folder.
@@ -14,7 +16,7 @@ This is the instruction file for any coding agent (Codex, Claude Code, …). `CL
 
 ## Real people
 - **No photo of a real person goes to Dreamina, GitHub or OneDrive.** The photos in `ch1_v2/cast/grandpa_source*` stay on the project owner's Mac.
-- School photos for Chapter 3 need permission from the people shown, and are edited only on the Mac.
+- School photos for Chapter 3: permission has been given (user, 2026-12-25). They go into `ch3/photos/`, are edited only on the Mac, and that folder is never copied to GitHub, OneDrive or Dreamina.
 - If Dreamina refuses a face, stop and report. Don't crop, stylize, edit or reword to get around it.
 
 ## Where files live

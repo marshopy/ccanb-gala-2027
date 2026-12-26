@@ -1,5 +1,6 @@
 # --- real people: never commit ---
 cast/
+photos/
 
 # --- Word scripts: the master copies are in OneDrive ---
 # Keep the leading slash. On a Mac, "Scripts/" without it would also hide ch1_v2/scripts/

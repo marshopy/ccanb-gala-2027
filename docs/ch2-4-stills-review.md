@@ -39,11 +39,16 @@ The project owner approved all eleven recommended pictures on December 25, 2026.
 
 - **Trees of Home and Warmth of Home:** the red paper strips around the door have tiny marks that are not real writing. They are hard to see at normal size. Smooth them over, or put a real couplet there, on the Mac before the video is made.
 
+## Settled
+
+- The venue is the same as in 2026. A video from that show is 1920 by 1080, 16:9, 24 pictures a second, the same as ours.
+- Chapter 3 uses real school photos.
+
 ## Still to decide
 
-- The screen shape at the venue. All pictures are 16:9.
 - How much of the screen the actors cover. The previews assume the lower 40%.
-- Chapter 3, "Learning Memories" and "Generations": real school photos are recommended.
+- Which school photos to use in Chapter 3, "Learning Memories" and "Generations". Permission has been given.
+- Yi's OK on how Grandpa gives the red envelope and receives the card from the screen.
 
 ## Video plan for the approved pictures
 
@@ -65,6 +70,29 @@ Each background gets one short clip on Seedance 1.0 Fast with a still camera. Th
 | | **Total** | | | **90 s** | **810** | |
 
 With half as much again for retakes: about 1220 credits. Chapter 3 from 0:30 to 1:10 uses real school photos. The repeating has not been tested yet.
+
+## Grandpa in Chapter 4
+
+Decided by the project owner on December 25, 2026: he is the same AI Grandpa as in Chapter 1 and appears only on the screen.
+
+| Shot | His lines, counted in the script | Seconds |
+|---|---|---|
+| Enters smiling with red envelopes and greets everyone | 1 | 12 |
+| Holds out a red envelope with both hands | 2 | 9 |
+| Thanks Cindy, touched | 3 | 7 |
+| Surprised: a gift for him? | 4 | 5 |
+| Admires the 福 card | 5 | 9 |
+| Moved, hand on his heart | 6 and 7 | 12 |
+| Invites everyone, then wishes the audience Gong Xi Fa Cai | 8, and the group line | 10 |
+| Closing words | 9, and the last group line | 12 |
+| Listens and smiles while others speak; repeated on the Mac | none | 8 |
+| **Total** | | **84** |
+
+- **Cost:** Seedance 2.6 Flash at 1080p, 40 credits a second (live price checked, the same with a voice recording added): 3,360 credits for one try each, about 5,000 with retakes. Together with the backgrounds: 4,170 and about 6,300.
+- **Record his voice first.** He talks face to face with Cindy, so closed lips would look wrong here. Dreamina accepts a voice recording as a guide, but doesn't promise that the lips match it exactly. Test one short line before making the rest. The speaker must agree to the recording being uploaded.
+- **Things he can't do from the screen** need Yi's OK, because the script says he hands over the red envelope and takes the card:
+  - Red envelope: he holds one out on the screen and lowers it out of the picture. A teacher standing by the screen gives Cindy the real one.
+  - 福 card: Cindy holds her card up to him. He looks at it with his hand on his heart, and the large 福 appears.
 
 ## Test of a cheaper video model (December 25, 2026)
 
