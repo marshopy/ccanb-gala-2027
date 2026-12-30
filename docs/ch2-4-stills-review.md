@@ -89,7 +89,7 @@ Decided by the project owner on December 25, 2026: he is the same AI Grandpa as 
 | **Total** | | **84** |
 
 - **Cost:** Seedance 2.6 Flash at 1080p, 40 credits a second (live price checked, the same with a voice recording added): 3,360 credits for one try each, about 5,000 with retakes. Together with the backgrounds: 4,170 and about 6,300.
-- **Record his voice first.** He talks face to face with Cindy, so closed lips would look wrong here. Dreamina accepts a voice recording as a guide, but doesn't promise that the lips match it exactly. Test one short line before making the rest. The speaker must agree to the recording being uploaded.
+- **Record his voice first.** He talks face to face with Cindy, so closed lips would look wrong here. Dreamina accepts a voice recording as a guide. A test on December 29 worked: the lips follow the words, and small timing differences are corrected on the Mac. The speaker must agree to the recording being uploaded.
 - **Things he can't do from the screen** need Yi's OK, because the script says he hands over the red envelope and takes the card:
   - Red envelope: he holds one out on the screen and lowers it out of the picture. A teacher standing by the screen gives Cindy the real one.
   - 福 card: Cindy holds her card up to him. He looks at it with his hand on his heart, and the large 福 appears.
@@ -112,6 +112,23 @@ Two 5-second clips in 1080p with **Seedance 1.0 Fast**, each starting from a rec
 - Clips can only be 5 or 10 seconds long.
 - The picture is 1920 by 1088. Cut off the bottom 8 lines in the edit.
 - One take of each, so check every new clip.
+
+## Test with free credits (December 29, 2026)
+
+The plan has ended. Tonight the account had 150 free credits that expired the same evening. Two clips at 720p, 130 credits:
+
+| | Grandpa's lips | Quiet Evening |
+|---|---|---|
+| File | `ch4/clips/CH4_grandpalips_seedance2.6flash720p_t1` | `ch2/clips/CH2_street_seedance1.0fast720p_t1` |
+| Made with | Seedance 2.6 Flash, 5 s, 70 credits, with the AI narrator's line from Chapter 1 as the recording | Seedance 1.0 Fast, 10 s, 60 credits |
+| Result | **Good.** The lips close on the "b" of "beneath" and the "m" of "Mountains". Face and robe hold | **Not usable.** The lights turn bright yellow in the first 5 seconds, a street lamp appears, and no snow falls |
+| Flaw | The mouth moves a little in the pause after "Caves" | Size is 1248 by 704, not 1280 by 720 |
+
+- **Dreamina speaks the line again instead of using the recording itself.** Each phrase starts up to 0.2 seconds earlier or later than in the recording. `CH4_grandpalips_t1_original_voice.mp4` has the original recording on top, with the picture re-timed phrase by phrase on the Mac. This is how the real voice would be added.
+- **Clips made without a plan have a "Dreamina AI" mark in the corner,** so free credits are only good for tests.
+- **For the next Quiet Evening clip:** leave the lights out of the prompt. Snow can be added on the Mac if the model doesn't make it.
+- **Prices without a plan** (live quotes): Seedance 2.6 Flash is the only 1080p model tried that is still open, at 40 credits a second. The eleven others tried need a plan at 1080p.
+- **Plan prices are back to normal** (project owner, December 29): Basic $15, Standard $36, Advanced $79 a month.
 
 ## Cost
 

@@ -952,5 +952,25 @@
   "after": 0,
   "resourceId": "df03989d-c1d7-4aec-b6a4-5cf7789dced2",
   "file": "ch4/clips/CH4_audience_seedance1.0fast_t1.mp4"
+ },
+ "CH4_grandpalips_seedance2.6flash720p_t1": {
+  "nodeId": "node_d39cghk90w",
+  "submitId": "6a702fb8-fbdf-4ea5-9839-7dd20d5506e6",
+  "state": "succeeded",
+  "credits": 70,
+  "before": 150,
+  "after": 80,
+  "resourceId": "01a7e23b-cb95-4c87-b5fc-5e7715592909",
+  "file": "ch4/clips/CH4_grandpalips_seedance2.6flash720p_t1.mp4"
+ },
+ "CH2_street_seedance1.0fast720p_t1": {
+  "nodeId": "node_2qp79q4vnd",
+  "submitId": "a60c2af0-f9c5-4f4a-a37c-ec46ff06e070",
+  "state": "succeeded",
+  "credits": 60,
+  "before": 80,
+  "after": 20,
+  "resourceId": "0d1e978b-3e9d-494b-abd3-3c45231fc089",
+  "file": "ch2/clips/CH2_street_seedance1.0fast720p_t1.mp4"
  }
 }

@@ -4,7 +4,7 @@ This is the instruction file for any coding agent (Codex, Claude Code, …). `CL
 
 ## Current work
 - **Chapter 1 《溯源》** is in `ch1_v2/`. The current film is `ch1_v2/cuts/ch1_v2_stage_v5.mp4` (1080p, 144 s), built by `ch1_v2/make_film_1080p.py`. Read `ch1_v2/README.md` first. What is left: real voices and Chinese subtitles in January 2027 (`docs/ch1-plan.md`).
-- **Chapters 2, 3 and 4** have still pictures (2026-12-25), in `ch2/`, `ch3/` and `ch4/`. The user approved all eleven recommended pictures on 2026-12-25; they and the video plan are in `docs/ch2-4-stills-review.md`. Only two 5-second test clips exist (`ch2/clips/`, `ch4/clips/`).
+- **Chapters 2, 3 and 4** have still pictures (2026-12-25), in `ch2/`, `ch3/` and `ch4/`. The user approved all eleven recommended pictures on 2026-12-25; they and the video plan are in `docs/ch2-4-stills-review.md`. Only test clips exist (`ch2/clips/`, `ch4/clips/`); no final video yet. The Dreamina plan ended on 2026-12-27, and clips made without a plan carry a "Dreamina AI" mark.
 - The girl's name is **Cindy** (Alice in the Word scripts and in older files). She is a real actor live on stage and is never on screen.
 - **Grandpa in Chapter 1** is an AI character on screen, described in words only. His portrait is `ch1_v2/cast/grandpa_look.png` (`GRANDPA_look2_gptimage2.6_t1`, picked by the user 2026-12-25).
 - **Grandpa in Chapter 4** is the same AI Grandpa, also only on the screen, not live (user, 2026-12-25). Plan in `docs/ch2-4-stills-review.md`.
